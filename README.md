@@ -4,7 +4,7 @@
 
 **Back-end developer in training — Java · Spring Boot · Node.js**
 
-Computer Science student at IFPI · Picos, PI — Brazil
+IT Technician graduated from IFPI · ADS student · Picos, PI — Brazil
 
 [Portfolio][portfolio] · [LinkedIn][linkedin] · [Email][email] · [WhatsApp][whatsapp] · [Português](#pt-br)
 
@@ -14,10 +14,11 @@ Computer Science student at IFPI · Picos, PI — Brazil
 
 ### 👋 About me
 
-I'm Carlos, a technical high school student in Computer Science at the **Federal Institute of Piauí (IFPI)**. I learn best by building: every project below started as a real problem — a restaurant that needed a cash register, a store that needed to stop using spreadsheets — and ended as a full system with API, database, authentication and a UI someone can actually use.
+I'm Carlos, an **IT Technician** graduated from the **Federal Institute of Piauí (IFPI)**, currently studying **Systems Analysis and Development (ADS)**. I learn best by building: every project below started as a real problem — a restaurant that needed a cash register, a store that needed to stop using spreadsheets — and ended as a full system with API, database, authentication and a UI someone can actually use.
 
 **Right now**
 
+- 🎓 Studying **Systems Analysis and Development (ADS)**
 - 🔭 Building **[Dosific][dosific]**, **[UpStock][upstock]** and **[UpCaixa][upcaixa]**
 - 🌱 Learning **Spring Boot**, **Java 21** and **TypeScript**
 - 🎯 Goal: work as a back-end developer, writing APIs and data models that hold up in production
@@ -105,10 +106,11 @@ Compares supplements by **cost per dose** instead of total price. Community prod
 
 ## 🇧🇷 Português
 
-Sou estudante de **Informática** no IFPI (Picos, PI) e desenvolvedor back-end em formação. Aprendo construindo: cada projeto abaixo nasceu de um problema real — um restaurante que precisava de caixa, uma loja que precisava parar de usar planilha — e virou um sistema completo, com API, banco de dados, autenticação e interface que dá para usar sem manual.
+Sou **Técnico em Informática** formado pelo IFPI (Picos, PI), atualmente cursando **ADS (Análise e Desenvolvimento de Sistemas)**, e desenvolvedor back-end em formação. Aprendo construindo: cada projeto abaixo nasceu de um problema real — um restaurante que precisava de caixa, uma loja que precisava parar de usar planilha — e virou um sistema completo, com API, banco de dados, autenticação e interface que dá para usar sem manual.
 
 **O que estou fazendo agora**
 
+- 🎓 Cursando **ADS (Análise e Desenvolvimento de Sistemas)**
 - 🔭 Desenvolvendo o **[Dosific][dosific]**, o **[UpStock][upstock]** e o **[UpCaixa][upcaixa]**
 - 🌱 Estudando **Spring Boot**, **Java 21** e **TypeScript**
 - 🎯 Objetivo: atuar como desenvolvedor back-end, escrevendo APIs e modelos de dados que aguentam produção
